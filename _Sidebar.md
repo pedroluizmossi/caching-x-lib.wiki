@@ -4,9 +4,9 @@
     *   [1.3 Your First Caching Application](./1.3-Your-First-Caching-Application)
 
 *   **2. Usage Guides & Patterns**
-    *   [2.1.1 Declarative Caching] Basic Usage GET & EVICT(./2.1.1 Declarative Caching] Basic Usage GET & EVICT)
+    *   [2.1.1 Declarative Caching Basic Usage GET & EVICT](./2.1.1 Declarative-Caching-Basic-Usage-GET-&-EVICT)
     *   [2.1.2 Mastering SpEL for Keys](./2.1.2 Mastering SpEL for Keys)
-    *   [2.1.3 Handling Generics and Optionals with @CacheX](./2.1.3 Handling Generics and Optionals with @CacheX)
+    *   [2.1.3 Handling Generics and Optionals with @CacheX](./2.1.3-Handling-Generics-and-Optionals-with-@CacheX)
     *   [2.2 Programmatic Caching CacheService](./2.2-Programmatic-Caching-(CacheService)
     *   [2.3 Common Caching Patterns](./2.3-Common-Caching-Patterns)
 
