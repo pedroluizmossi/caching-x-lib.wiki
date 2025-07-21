@@ -9,7 +9,7 @@
 
 *   **2. Usage Guides & Patterns**
     *   **2.1 Declarative Caching (@CacheX)**
-        *   [2.1.1 Basic Usage (GET & EVICT)](./2.1.1-Basic-Usage-(GET-&-EVICT))
+        *   [2.1.1 Basic Usage GET & EVICT](./2.1.1-Basic-Usage-GET-&-EVICT)
         *   [2.1.2 Mastering SpEL for Keys](./2.1.2-Mastering-SpEL-for-Keys)
         *   [2.1.3 Handling Generics & Optionals](./2.1.3-Handling-Generics-and-Optionals)
     *   **2.2 Programmatic Caching (CacheService)**
