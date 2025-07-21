@@ -34,7 +34,8 @@
 
 *   **5. Architecture & Internals**
     *   [5.1 Design Principles](./5.1-Design-Principles)
-    *   [5.2 Extending the Library](./5.2-Extending-the-Library)
+    *   [5.2 Module Breakdown](./5.2-Module-Breakdown)
+    *   [5.3 Extending the Library](./5.3-Extending-the-Library)
 
 *   **6. Troubleshooting & FAQ**
     *   [Troubleshooting & FAQ](./6-Troubleshooting-&-FAQ)
