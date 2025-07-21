@@ -25,7 +25,7 @@
     *   [3.1 Global & Async Configuration](./3.1-Global-&-Async-Configuration)
     *   [3.2 L1 Cache (Caffeine)](./3.2-L1-Cache-(Caffeine))
     *   [3.3 L2 Cache (Redis)](./3.3-L2-Cache-(Redis))
-    *   [3.4 Complete application.yml Example](./3.4-Complete-application.yml-Example)
+    *   [3.4 Complete Configuration Examples](./3.4-Complete-Configuration-Examples)
 
 *   **4. Advanced Topics**
     *   [4.1 Resilience with Circuit Breaker](./4.1-Resilience-with-Circuit-Breaker)
